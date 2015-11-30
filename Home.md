@@ -12,7 +12,7 @@ If you are having issues, please consult our [TROUBLE SHOOTING](https://github.c
 Installation
 ------------
 
-Before installing this plugin firstly make sure you are logged in as an Administrator and that you are using Moodle 2.3 or higher.
+Before installing this plugin firstly make sure you are logged in as an Administrator and that you are using Moodle 2.6 or higher.
 
 Note: the [TURNITINTOOLTWO](https://github.com/turnitin/moodle-mod_turnitintooltwo) module must be installed before you can use the plagiarism plugin.
 
