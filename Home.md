@@ -1,5 +1,4 @@
 # Turnitin Plagiarism plugin for Moodle
-=====================================
 
 Please be aware that the **Develop** branch should not be considered production ready, although it contains the latest fixes and features it may contain bugs. It should be avoided in favour of the **Master** branch which is the latest available branch that has been through the QA process. Please make any pull requests you would like to make to the develop branch.
 
@@ -10,7 +9,6 @@ If you would like to contribute to the plugin please see our [CONTRIBUTIONS](htt
 If you are having issues, please consult our [TROUBLE SHOOTING](https://github.com/turnitin/moodle-plagiarism_turnitin/blob/master/TROUBLESHOOTING.md) page.
 
 ## Installation
-------------
 
 Before installing this plugin firstly make sure you are logged in as an Administrator and that you are using Moodle 2.6 or higher.
 
