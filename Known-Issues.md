@@ -10,6 +10,10 @@ However, there is a slight difference in how Moodle and Turnitin handle the rele
 
 With Group submissions, only the submitting student will be able to view the Originality Report in the Turnitin Document Viewer. However, all members of the group will have any grades awarded through GradeMark applied to them and they will all be able to see the Originality Score in the Moodle Assignment inbox.
 
+### Turnitin EULA is not presented in Moodle forums when replying to a post
+
+The Turnitin EULA will only be shown to the student if they are starting a discussion topic AND the forum has a description. If they are replying to a post then it won't be shown. This isn't something we have control over unfortunately, but the best workaround is to create a Moodle assignment with Turnitin enabled and require students submit to that first.
+
 ### Turnitin class/course length is currently restricted to 7 years
 
 The length of a class/course in Turnitin is currently restricted to 7 years. This isn't specific to Moodle and is an issue that is being reviewed, please contact Product Support if this causes any problems or you have any questions.
